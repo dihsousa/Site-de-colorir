@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Desenhos para Colorir - DJMarketingDigital</title>
+    <meta name="description" content="Baixe 100 desenhos em preto e branco para colorir. Totalmente grátis e com download em 1 clique!">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #4361ee;
+            --primary-dark: #3a56d4;
+            --secondary: #7209b7;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .donate-btn {
+            background: var(--secondary);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(114, 9, 183, 0.3);
+        }
+
+        .donate-btn:hover {
+            background: #5a0890;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            background: white;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .search-box {
+            position: relative;
+            max-width: 500px;
+            margin: 0 auto 2rem;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.9rem 1rem 0.9rem 2.8rem;
+            border: 2px solid #e9ecef;
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .image-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .image-wrapper {
+            height: 260px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f8f9fa;
+            padding: 15px;
+        }
+
+        .image-wrapper canvas {
+            max-width: 100%;
+            max-height: 100%;
+            border: 1px dashed #ddd;
+        }
+
+        .download-btn {
+            display: block;
+            margin: 12px;
+            padding: 0.8rem;
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .download-btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .donate-section {
+            text-align: center;
+            padding: 3rem 0;
+            background: white;
+            border-radius: 16px;
+            margin: 3rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .donate-large {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, var(--secondary), #9d4edd);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 8px 25px rgba(114, 9, 183, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .donate-large:hover {
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: var(--gray);
+            font-size: 0.9rem;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 3rem;
+            color: var(--gray);
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .header-inner { flex-direction: column; gap: 1rem; }
+            .gallery { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.9rem; }
+            .gallery { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-inner">
+                <a href="#" class="logo">DJ<span>Marketing</span>Digital</a>
+                <a href="https://link.mercadopago.com.br/doacaositecolorir" target="_blank" class="donate-btn">
+                    <i class="fas fa-heart"></i> Doar
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>100 Desenhos para Colorir</h1>
+            <p>Desenhos originais em preto e branco. Baixe com 1 clique!</p>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar (ex: leão, carro, princesa...)">
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div id="gallery" class="gallery"></div>
+        <div id="noResults" class="no-results">
+            <p>Nenhum desenho encontrado.</p>
+        </div>
+    </div>
+
+    <section class="donate-section">
+        <div class="container">
+            <h2>Apoie o Projeto!</h2>
+            <p>Sua doação ajuda a manter novos desenhos gratuitos.</p>
+            <a href="https://link.mercadopago.com.br/doacaositecolorir" target="_blank" class="donate-large">
+                <i class="fas fa-heart"></i> Fazer Doação
+            </a>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #999;">
+                Pagamento 100% seguro pelo <strong>Mercado Pago</strong>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DJMarketingDigital - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // === GERADOR DE 100 DESENHOS ORIGINAIS EM P&B ===
+        const desenhos = [
+            "Leão rugindo", "Elefante com tromba", "Girafa comendo folhas", "Tigre com listras", "Urso polar pescando",
+            "Panda com bambu", "Cachorro latindo", "Gato dormindo", "Cavalo galopando", "Coelho pulando",
+            "Carro de corrida", "Avião decolando", "Barco à vela", "Trem a vapor", "Foguete no espaço",
+            "Castelo com torres", "Casa na árvore", "Fazenda com celeiro", "Jardim com flores", "Árvore frutífera",
+            "Princesa com coroa", "Príncipe com espada", "Dragão cuspindo fogo", "Unicórnio mágico", "Sereia nadando",
+            "Robô com engrenagens", "Dinossauro T-Rex", "Triceratops", "Pterodáctilo voando", "Baleia saltando",
+            "Tubarão com dentes", "Polvo com tentáculos", "Golfinho pulando", "Coruja na noite", "Águia voando",
+            "Pavão com cauda", "Flamingo em uma perna", "Cisne no lago", "Borboleta voando", "Joaninha na folha",
+            "Abelha no favo", "Caracol com concha", "Esquilo com noz", "Raposa na florefindo", "Lobo uivando",
+            "Cervo com galhadas", "Macaco pendurado", "Canguru com filhote", "Pinguim deslizando", "Camelo no deserto",
+            "Zebra listrada", "Hipopótamo bocejando", "Rinoceronte", "Guepardo correndo", "Morcego na caverna",
+            "Arara com penas", "Tucano com bico", "Peixe-palhaço", "Cavalo-marinho", "Estrela do mar",
+            "Caranguejo na areia", "Tartaruga nadando", "Crocodilo no rio", "Cobra enrolada", "Lagarto no sol",
+            "Sapo pulando", "Libélula no lago", "Formiga carregando", "Minhoca na terra", "Centopeia",
+            "Escorpião do deserto", "Morcego da fruta", "Foca no gelo", "Lontra brincando", "Castor construindo",
+            "Texugo na toca", "Urso pardo", "Alce na floresta", "Búfalo na pradaria", "Antílope saltando",
+            "Avestruz correndo", "Emu australiano", "Kiwi da Nova Zelândia", "Pato no lago", "Ganso voando",
+            "Galinha com pintinhos", "Galo cantando", "Peru exibido", "Ovelha no pasto", "Vaca leiteira",
+            "Porco na lama", "Cabra escalando", "Burro carregando", "Lhama andina", "Alpaca fofa",
+            "Iaque tibetano", "Bode barbudo", "Carneiro com chifres", "Veado na neve", "Canguru vermelho",
+            "Coala na árvore", "Ornitorrinco nadando", "Diabo-da-tasmânia", "Quati procurando", "Capivara no rio"
+        ];
+
+        // === FUNÇÃO: Gerar SVG de desenho em P&B ===
+        function gerarDesenhoSVG(nome) {
+            const seed = nome.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
+            const rand = (min, max) => (seed % (max - min + 1)) + min;
+
+            let svg = `<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">`;
+            svg += `<rect width="300" height="300" fill="white"/>`;
+
+            // Estilo base
+            const stroke = "black";
+            const fill = "none";
+            const sw = 2 + (seed % 3);
+
+            // Desenhar formas baseadas no nome
+            if (nome.includes("Leão") || nome.includes("Tigre") || nome.includes("Guepardo")) {
+                // Cabeça de felino
+                svg += `<circle cx="150" cy="120" r="60" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<circle cx="120" cy="100" r="15" fill="${stroke}"/>`;
+                svg += `<circle cx="180" cy="100" r="15" fill="${stroke}"/>`;
+                svg += `<path d="M130 140 Q150 155 170 140" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                // Orelhas
+                svg += `<path d="M110 80 L120 60 L135 75 Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<path d="M165 75 L180 60 L190 80 Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                // Juba (leão)
+                if (nome.includes("Leão")) {
+                    for (let i = 0; i < 12; i++) {
+                        const ang = i * 30 * Math.PI / 180;
+                        const x1 = 150 + 65 * Math.cos(ang);
+                        const y1 = 120 + 65 * Math.sin(ang);
+                        const x2 = 150 + 80 * Math.cos(ang);
+                        const y2 = 120 + 80 * Math.sin(ang);
+                        svg += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${stroke}" stroke-width="${sw}" stroke-linecap="round"/>`;
+                    }
+                }
+            } else if (nome.includes("Elefante") || nome.includes("Rinoceronte")) {
+                svg += `<ellipse cx="150" cy="140" rx="80" ry="60" fill="${fill}" stroke="${stroke}" stroke-width="${sw+1}"/>`;
+                svg += `<circle cx="100" cy="110" r="20" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<circle cx="200" cy="110" r="20" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                // Tromba
+                svg += `<path d="M150 140 Q120 180 100 220 Q95 240 110 250" fill="${fill}" stroke="${stroke}" stroke-width="${sw+1}"/>`;
+            } else if (nome.includes("Girafa")) {
+                svg += `<rect x="135" y="80" width="30" height="120" rx="15" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<circle cx="150" cy="65" r="25" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                for (let y = 100; y < 190; y += 25) {
+                    svg += `<rect x="120" y="${y}" width="60" height="15" fill="${stroke}"/>`;
+                }
+            } else if (nome.includes("Carro")) {
+                svg += `<rect x="60" y="160" width="180" height="60" rx="20" fill="${fill}" stroke="${stroke}" stroke-width="${sw+1}"/>`;
+                svg += `<rect x="80" y="130" width="60" height="40" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<rect x="160" y="130" width="60" height="40" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<circle cx="90" cy="220" r="20" fill="${stroke}"/>`;
+                svg += `<circle cx="210" cy="220" r="20" fill="${stroke}"/>`;
+            } else if (nome.includes("Castelo")) {
+                svg += `<rect x="70" y="100" width="160" height="150" fill="${fill}" stroke="${stroke}" stroke-width="${sw+1}"/>`;
+                svg += `<path d="M70 100 L100 70 L130 100 Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<path d="M170 100 L200 70 L230 100 Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<rect x="100" y="180" width="40" height="70" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                svg += `<rect x="160" y="180" width="40" height="70" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+            } else {
+                // Desenho genérico com formas aleatórias
+                for (let i = 0; i < 8; i++) {
+                    const x = rand(50, 250), y = rand(70, 230), r = rand(15, 50);
+                    if (i % 2 === 0) {
+                        svg += `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                    } else {
+                        const w = rand(30, 80), h = rand(30, 80);
+                        svg += `<rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="${rand(0,10)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+                    }
+                }
+            }
+
+            // Assinatura discreta
+            svg += `<text x="240" y="290" font-size="12" fill="#ccc" font-family="Arial">DJ</text>`;
+            svg += `</svg>`;
+            return svg;
+        }
+
+        // === GERAR GALERIA ===
+        const gallery = document.getElementById('gallery');
+        const searchInput = document.getElementById('searchInput');
+        const noResults = document.getElementById('noResults');
+
+        function renderizar() {
+            const query = searchInput.value.toLowerCase().trim();
+            gallery.innerHTML = '';
+
+            const filtrados = desenhos.filter(d => d.toLowerCase().includes(query));
+
+            if (filtrados.length === 0) {
+                noResults.style.display = 'block';
+                return;
+            }
+            noResults.style.display = 'none';
+
+            filtrados.forEach((nome, i) => {
+                const card = document.createElement('div');
+                card.className = 'image-card';
+
+                const canvas = document.createElement('canvas');
+                canvas.width = 300;
+                canvas.height = 300;
+                const ctx = canvas.getContext('2d');
+
+                const svg = gerarDesenhoSVG(nome);
+                const img = new Image();
+                img.onload = () => {
+                    ctx.drawImage(img, 0, 0, 300, 300);
+                };
+                img.src = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svg)));
+
+                const wrapper = document.createElement('div');
+                wrapper.className = 'image-wrapper';
+                wrapper.appendChild(canvas);
+
+                const btn = document.createElement('a');
+                btn.className = 'download-btn';
+                btn.innerHTML = '<i class="fas fa-download"></i> Baixar';
+                btn.href = '#';
+                btn.onclick = (e) => {
+                    e.preventDefault();
+                    const link = document.createElement('a');
+                    link.download = `${nome.replace(/[^a-z0-9]/gi, '_')}.png`;
+                    canvas.toBlob(blob => {
+                        link.href = URL.createObjectURL(blob);
+                        link.click();
+                    }, 'image/png');
+                };
+
+                card.appendChild(wrapper);
+                card.appendChild(btn);
+                gallery.appendChild(card);
+            });
+        }
+
+        // Busca em tempo real
+        searchInput.addEventListener('input', renderizar);
+
+        // Inicializar
+        window.onload = () => {
+            setTimeout(renderizar, 300);
+        };
+    </script>
+</body>
+</html>
